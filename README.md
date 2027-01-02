@@ -9,11 +9,23 @@ also keep that in view on top of your VR games.
 - **Small window:** shrink the window and it shows just the level and rate
 - Works offline, with no account
 
-## Install
+## Install on Windows with one file
+
+1. Turn on developer mode for the headset and plug it into your PC.
+2. Put these in the folder with Google's [Platform Tools](https://developer.android.com/tools/releases/platform-tools), next to
+   `adb.exe`: the APK file, and [`2027-01-02-quest-battery-setup.bat`](setup/2027-01-02-quest-battery-setup.bat).
+3. Double-click the setup file and follow what it says.
+
+It also works from your Downloads folder, if `platform-tools` is in there too.
+
+It installs Quest Battery, opens the store page of Meta's tool if that is missing, and turns on the overlay.
+Two switches stay manual, and it tells you which: **Battery readout** in Quest Battery, and **Display Debug
+Data on Overlay** in Meta's tool.
+
+## Install by hand
 
 1. Turn on developer mode for the headset and connect it to your computer by USB.
-2. In the folder with Google's [Platform Tools](https://developer.android.com/tools/releases/platform-tools), run this with the
-   name of the APK file:
+2. In the Platform Tools folder, run this with the name of the APK file:
 
    ```bash
    .\adb install -r 2027-01-02-quest-battery-v1.0.apk
